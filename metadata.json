@@ -1,0 +1,12 @@
+{
+  "name": "Chicken Republic",
+  "description": "Premium Nigerian fast-food brand known for affordable, fast, and mouth-watering fried chicken and meals.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "Online Ordering",
+    "Menu Display",
+    "Store Finder"
+  ]
+}
